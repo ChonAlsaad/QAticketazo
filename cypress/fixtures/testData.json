@@ -1,0 +1,48 @@
+{
+  "validUser": {
+    "firstName": "Jouni",
+    "lastName": "Alsaad",
+    "phone": "3815678901",
+    "dni": "94555555",
+    "province": "Jujuy",
+    "city": "San Salvador de Jujuy",
+    "birthDate": "1996-09-10T00:00:00.000Z",
+    "email": "jouni.alsaad@example.com",
+    "confirmEmail": "jouni.alsaad@example.com",
+    "password": "Password123!",
+    "confirmPassword": "Password123!"
+  },
+
+  "invalidUsers": {
+    "invalidMail": {
+      "firstName": "Jouni",
+      "lastName": "Alsaad",
+      "phone": "3815555555",
+      "dni": "94555555",
+      "province": "Jujuy",
+      "city": "San Salvador de Jujuy",
+      "birthDate": "1996-09-10T00:00:00.000Z",
+      "email": "jouni.alsaad@example.com",
+      "confirmEmail": "jouni-alsaad@example.com",
+      "password": "Password123!",
+      "confirmPassword": "Password123!"
+    },
+    "emptyPhone": {
+      "firstName": "Jouni",
+      "lastName": "Alsaad",
+      "phone": "",
+      "dni": "94555555",
+      "province": "Buenos Aires",
+      "city": "La Plata",
+      "birthDate": "1996-09-10T00:00:00.000Z",
+      "email": "jouni.alsaad@example.com",
+      "confirmEmail": "jouni.alsaad@example.com",
+      "password": "Password123!",
+      "confirmPassword": "Password123!"
+    }
+  },
+  "testMessages": {
+    "invalidDNI": "Ingrese un DNI válido",
+    "requiredPhone": "Este campo es obligatorio"
+  }
+}
